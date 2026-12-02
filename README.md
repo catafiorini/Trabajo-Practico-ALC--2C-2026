@@ -17,9 +17,10 @@ Todas las operaciones de álgebra lineal (productos de matrices, factorizaciones
 
 ## Contenido
 
-- `alc.py`: biblioteca con todas las funciones.
-- `grupo_XX_TP.ipynb`: notebook con los resultados y conclusiones.
-- Carpetas `calib`, `futbol`, `salguero` y `heli`: datos de cada ejercicio.
+- `alc.py`: biblioteca con todas las funciones del laboratorio y del TP.
+- `test_labo.py`: tests de las funciones del laboratorio.
+- `grupo_alfajorverde_TP.ipynb`: notebook con los resultados y conclusiones.
+- `template-alumnos-20261020/`: datos de cada ejercicio (carpetas `calib`, `futbol`, `salguero` y `heli`).
 
 ## Integrantes
 
